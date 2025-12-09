@@ -6,6 +6,7 @@ const funcB = () => {
   console.log("funcB output");
 };
 
+// POINT デフォルトエクスポートの使い方
 export default funcB;
 
 class User {
