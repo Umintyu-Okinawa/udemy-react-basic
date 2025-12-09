@@ -12,17 +12,17 @@ const Child = () => {
 };
 
 // POINT コンポーネントを default export
-export default Child;
+// export default Child;
 
-/* POINT default export の別の記法
+/* POINT default export の別の記法 */
 
 export default () => {
   return (
     <div className="component">
-      <h3>Hello Component</h3>
+      <h3>Child Component</h3>
       <List />
     </div>
   );
 };
 
- */
+ 
