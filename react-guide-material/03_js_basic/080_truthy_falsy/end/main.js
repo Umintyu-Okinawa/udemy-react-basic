@@ -12,16 +12,22 @@ undefined
 NaN (Not a Number)
 */
 
+
+// POINT 三項演算子（ ? : ）の使い方
 const a = 0;
-let result = a ? 10 : -10;
+
+let result = a ? 10 : -10; 
+
 console.log(result);
 
+// POINT truthyとfalsyについて
 const falsy = 0;
+
 const truthy = 1;
 console.log(Boolean(truthy));
 console.log(Boolean(falsy));
 
-// 論理積 (&&) について
+// POINT 論理積 (&&) について
 const resultA = "" && "foo";
 const resultB = 2 && 1 && 0 && 3;
 const resultC = "foo" && 4;
@@ -35,6 +41,10 @@ const resultD = "" || "foo";
 const resultE = 0 || 2 || 0;
 const resultF = "foo" || 4;
 
+console.log(resultA);
+console.log(resultB);
+console.log(resultC);
+// POINT 理論和 (||) について
 console.log(resultD);
 console.log(resultE);
 console.log(resultF);
