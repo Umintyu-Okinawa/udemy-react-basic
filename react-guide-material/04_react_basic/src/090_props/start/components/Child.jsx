@@ -4,7 +4,7 @@
 */
 
 import "./Child.css";
-
+/* POINT Propsを分割代入で受け取る！ */
 const Child = () => {
   return (
     <div className="component">
