@@ -1,13 +1,5 @@
 import Child from "./components/Child";
 
-const Example = () => {
-return (
-    <>
-    <Child />
-    <Child color="red" />
-    </>
-  )
-};
-
+const Example = () => <Child />;
 
 export default Example;
