@@ -1,5 +1,6 @@
 import { useState } from "react";
 
+// POINT stateとレンダリングの仕組み
 const Example = () => {
   let displayVal;
   let [ val, setVal ] = useState();
