@@ -10,7 +10,21 @@
     <script type="text/babel">
       const appEl = document.querySelector("#app");
       const root = ReactDOM.createRoot(appEl);
-      root.render(<h1>こんにちは</h1>);
+      // // POINT コンポーネントの定義方法
+      // function Example() {
+      //   return <h1>hello components</h1>;
+      // }
+
+      // POINT コンポーネントの定義方法
+        const Example = () => ( 
+          <div>
+            <h1>hello components</h1>
+          </div>
+        );
+      
+
+      // POINT コンポーネントをレンダリングする
+      root.render(<Example />);
     </script>
   </body>
 </html>
