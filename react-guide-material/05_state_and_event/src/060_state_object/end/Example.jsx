@@ -8,9 +8,9 @@ const Example = () => {
 
   const changeName = (e) => {
     person.name = '';
-    console.log({ ...person, name: e.target.value, age: 20 })
+    console.log({name: e.target.value, age: 20 })
     // setPerson({ name: e.target.value, age: person.age })
-    setPerson({ ...person, name: e.target.value })
+    setPerson({name: e.target.value })
   }
   const changeAge = (e) => {
     setPerson({ name: person.name, age: e.target.value })
