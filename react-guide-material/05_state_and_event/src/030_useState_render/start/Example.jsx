@@ -9,7 +9,9 @@ const Example = () => {
       <input
         type="text"
         onChange={(e) => {
+          // POINT stateの更新は予約される（すぐには更新されない。）
           console.log(e.target.value);
+          // 変更用の関数を呼び出して、stateを更新する
           setVal(e.target.value);
           // displayVal = e.target.value;
         }}
