@@ -40,15 +40,16 @@ const Example = () => {
     /* POINT 直接記述することによって可読性が大きく低下するので、可読性が向上する方法を考えて実装してみよう */
   };
 
-
+//レンダリング
   return (
     <>
       <button style={style} onClick={clickHandler}>
-        ボタン
+        //ボタンをレンダリング
       </button>
       <div style={{ textAlign: "center" }}>{isSelected && "クリックされました。"}</div>
+      //クリックされたテキストをレンダリング
     </>
   );
 };
-
+//エクスポート
 export default Example;
