@@ -7,8 +7,8 @@ const Profile = ({ name, age, hobbies }) => {
       <div>
         <div>Hobby:</div>
         <ul>
-          {hobbies.map((hobby) => (
-            <li>{hobby}</li>
+         {hobbies.map((hobby) => (
+            <li key={hobby}>{hobby}</li>
           ))}
         </ul>
       </div>
