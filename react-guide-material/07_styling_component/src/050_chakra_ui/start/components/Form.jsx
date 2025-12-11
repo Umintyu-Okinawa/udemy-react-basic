@@ -21,7 +21,7 @@ const Form = ({ createTodo }) => {
       });
       return;
     }
-
+//新しいtodoを作成
     const newTodo = {
       id: Math.floor(Math.random() * 1e5),
       content: enteredTodo,
