@@ -33,4 +33,6 @@ const Example = () => {
   );
 };
 
+//エクスポート
 export default Example;
+
