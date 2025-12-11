@@ -6,30 +6,33 @@ const FirstButton = styled.button`
   padding: 0.5rem 0;
   margin: 0.5rem 1rem;
   width: 11rem;
+  background: pink;
   border: none;
+`;
+
+const SecondButton = styled(FirstButton)`
+  background: red;
+  color: white;
+`;
+// 2024/12 Transient props を使用するように修正
+const ThirdButton = styled(SecondButton)`
+  background: ${({ $dark }) => ($dark ? "black" : "green")};
 `;
 
 const Example = () => {
   return (
     <>
-      <h3>練習問題</h3>
-      <p>
-        記述を変更し、完成コードと同じ状態になるようにしてください。
-        <ul>
-          <li>Q1. FirstButtonのbackgroudをpinkにしてください。</li>
-          <li>
-            Q2.
-            FirstButtonを継承したSecondButtonを作成し、backgroudをredに、colorをwhiteにしてください。{" "}
-          </li>
-          <li>
-            Q3.
-            SecondButtonを継承したThirdButtonを作成し、props.darkがある場合のみbackgroudがblackに、ない場合はgreenになるようにしてください。
-          </li>
-        </ul>
-      </p>
       <FirstButton>ボタン1</FirstButton>
+
+      <SecondButton>ボタン2</SecondButton>
+
+      <ThirdButton>ボタン3</ThirdButton>
+
+      <ThirdButton $dark>ボタン3</ThirdButton>
     </>
   );
 };
 
+//エクスポート
 export default Example;
+

@@ -1,10 +1,27 @@
 import { useState } from "react";
+import { HStack, Input, Button, useToast } from "@chakra-ui/react";
+
 const Form = ({ createTodo }) => {
   const [enteredTodo, setEnteredTodo] = useState("");
 
+  // POINT ChakraのuseToastを使う
+  const toast = useToast();
+
   const addTodo = (e) => {
+    // イベントをpreventDefault
     e.preventDefault();
 
+    if (!enteredTodo) {
+      // エラーメッセージを表示
+      toast({
+        title: "新しいタスクを入力してください",
+        status: "error",
+        duration: 2000,
+        isClosable: true,
+      });
+      return;
+    }
+//新しいtodoを作成
     const newTodo = {
       id: Math.floor(Math.random() * 1e5),
       content: enteredTodo,
@@ -13,18 +30,42 @@ const Form = ({ createTodo }) => {
     createTodo(newTodo);
 
     setEnteredTodo("");
+
+    toast({
+      title: "新しいタスクを追加しました！",
+      description: enteredTodo,
+      status: "info",
+      duration: 3000,
+      isClosable: true,
+    });  
   };
+
   return (
-    <div>
-      <form onSubmit={addTodo}>
-        <input
-          type="text"
+    <form onSubmit={addTodo}>
+      <HStack>
+        {/* POINT ChakraのInputコンポーネントを使う  */}
+        <Input
+          placeholder="新しいタスク"
+          _placeholder={{ opacity: "0.3", color: "gray.500" }}
+          size="lg"
+          p={3}
+          bgColor="white"
+          variant="flushed"
           value={enteredTodo}
           onChange={(e) => setEnteredTodo(e.target.value)}
         />
-        <button>追加</button>
-      </form>
-    </div>
+        <Button
+          colorScheme="blue"
+          size="md"
+          bgColor="white"
+          variant="outline"
+          px={7}
+          type="submit"
+        >
+          追加
+        </Button>
+      </HStack>
+    </form>
   );
 };
 
