@@ -19,7 +19,7 @@ const Example = () => {
           <li>{animals[2]}</li> */}
           {/* {animalList}
           {helloAnimals} */}
-          {animals.map((animal) => <li>Hello, {animal}</li>)}
+          {animals.map((animal) => <li key={animal}>Hello, {animal}</li>)}
       </ul>
     </>
   );
