@@ -4,12 +4,15 @@ import { HStack, Input, Button, useToast } from "@chakra-ui/react";
 const Form = ({ createTodo }) => {
   const [enteredTodo, setEnteredTodo] = useState("");
 
+  // POINT ChakraのuseToastを使う
   const toast = useToast();
 
   const addTodo = (e) => {
+    // イベントをpreventDefault
     e.preventDefault();
 
     if (!enteredTodo) {
+      // エラーメッセージを表示
       toast({
         title: "新しいタスクを入力してください",
         status: "error",
