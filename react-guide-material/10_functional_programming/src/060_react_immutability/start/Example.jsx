@@ -37,3 +37,11 @@ const Example = () => {
 };
 
 export default Example;
+
+//111.セクションまとめ
+// POINT ReactでのImmutability
+// 関数型（純粋関数）
+// ・fn(決まった引数) -> 決まった戻り値
+// ・関数外の状態（データ）は参照・変更しない。
+// ・関数外に影響を及ぼさない。
+// ・引数で渡された値を変更しない。（★Immutability）
