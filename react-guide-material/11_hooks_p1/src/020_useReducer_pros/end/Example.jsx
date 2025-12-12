@@ -18,7 +18,7 @@ const Example = () => {
     //   return --prev;
     // }
   }, 0);
-
+// POINT useStateの使い方
   const countUp = () => {
     setState((prev) => ++prev);
   };
