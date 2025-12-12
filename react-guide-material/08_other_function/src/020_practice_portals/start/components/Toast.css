@@ -1,4 +1,4 @@
-.App-start .container .toast {
+.App-end .container .toast {
   position: absolute;
   bottom: 0;
   left: 0;
@@ -8,20 +8,20 @@
   z-index: 100;
   display: none;
 }
-.App-start .container .toast.is-visible {
+.App-end .container .toast.is-visible {
   transform: translateY(0);
   transition: transform 0.3s ease-in;
   display: block;
 }
 
-.App-start .container .toast__content {
+.App-end .container .toast__content {
   position: relative;
   background-color: rgba(255, 255, 255, 0.3);
   box-shadow: 0 0 8px gray;
   padding: 12px 50px;
 }
 
-.App-start .container .toast__button {
+.App-end .container .toast__button {
   background-color: transparent;
   border: none;
   cursor: pointer;
@@ -36,6 +36,6 @@
   font-size: 30px;
 }
 
-.App-start .container .toast__button:active {
+.App-end .container .toast__button:active {
   opacity: 0.3;
 }
