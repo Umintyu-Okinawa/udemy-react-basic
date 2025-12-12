@@ -43,4 +43,6 @@ const Example = () => {
   );
 };
 
+// セクションまとめ
+// useRef、useImperativeHandle、forwardRefを使って完成系の動画再生機能を作成
 export default Example;
