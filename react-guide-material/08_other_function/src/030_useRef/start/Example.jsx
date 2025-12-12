@@ -7,8 +7,7 @@ const Case1 = () => {
   const [value, setValue] = useState("");
   const inputRef = useRef();
 
-  // console.log(inputRef);
-
+  //インプット要素をフォーカスする
   return (
     <div>
       <h3>ユースケース1</h3>
