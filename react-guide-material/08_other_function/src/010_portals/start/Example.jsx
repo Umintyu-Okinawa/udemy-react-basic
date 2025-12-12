@@ -7,18 +7,13 @@ import Modal from "./components/Modal";
 第二引数: レンダー先のDOM要素
 */
 
-/* POINT createPortalはどんなときに使うか？
-子要素は親要素のスタイルによって表示に制限を受ける場合があります。
-（overflow: hidden 、 z-index 、 width　など・・・ ）
-それらの制限なく、子要素が親要素を「飛び出して」表示する必要があるときにcreatePortalを使うのが有効です。
-モーダル、ポップアップ、トーストは使用の代表例です。
-*/
 
 const Example = () => {
   const [modalOpen, setModalOpen] = useState(false);
   return (
-    <div>
-      <div className="container start"></div>
+    
+    <div onClick={() => console.log('空のdiv')}>
+      <div className="container end" onClick={() => console.log('container')} />
 
       <button
         type="button"
@@ -27,7 +22,14 @@ const Example = () => {
       >
         モーダルを表示する
       </button>
-      {modalOpen && <Modal handleCloseClick={() => setModalOpen(false)} />}
+      
+      {modalOpen && (
+        
+        <ModalPortal>
+          <Modal handleCloseClick={() => setModalOpen(false)} />
+        </ModalPortal>
+      )}
+      
     </div>
   );
 };
