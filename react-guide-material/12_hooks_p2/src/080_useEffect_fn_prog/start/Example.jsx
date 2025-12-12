@@ -1,7 +1,17 @@
-import { useEffect, useState, useLayoutEffect } from "react";
+import { useState, useEffect, useLayoutEffect } from "react";
+
+// 機能的な観点
+// コンポーネントマウント時、更新時のみ呼び出したい。
+
+// 純粋関数の観点
+// コンソールへのログ出力
+// DOM操作
+// サーバーとの通信
+// タイマー処理
+// ランダムな値の生成
 
 const Example = () => {
-  const [isDisp, setIsDisp] = useState(true);
+  const [ isDisp, setIsDisp ] = useState(true);
 
   return (
     <>
@@ -38,7 +48,7 @@ const Timer = () => {
     // // console.log('updated');
     
     document.title = 'counter:' + time;
-    window.localStorage.setItem('time-key', time);
+    window.localStorage.setItem('time-key-end', time);
 
     return () => {
       // debugger
@@ -47,7 +57,7 @@ const Timer = () => {
   }, [time]);
 
   useLayoutEffect(() => {
-    const _time = parseInt(window.localStorage.getItem('time-key'));
+    const _time = parseInt(window.localStorage.getItem('time-key-end'));
     if(!isNaN(_time)) {
       setTime(_time);
     }
@@ -77,3 +87,4 @@ const Timer = () => {
 };
 
 export default Example;
+//137
