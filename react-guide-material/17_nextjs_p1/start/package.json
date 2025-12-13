@@ -1,9 +1,10 @@
 {
-  "name": "start",
+  "name": "end",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 4000",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -15,7 +16,7 @@
     "typescript": ">=3.3.1"
   },
   "devDependencies": {
-    "eslint": "8.20.0",
-    "eslint-config-next": "12.2.3"
+    "eslint": "8.15.0",
+    "eslint-config-next": "12.1.6"
   }
 }
