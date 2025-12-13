@@ -4,3 +4,4 @@ export const navList = [
   "030_SG_fetch",
   "040_api_routes",
 ];
+//説明多め
