@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 
 // http://localhost:4010/040_api_routes
 
+//説明多め
 export default function Page() {
     const [ articles, setArticles ] = useState([]);
 
