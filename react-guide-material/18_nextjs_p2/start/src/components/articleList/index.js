@@ -1,3 +1,4 @@
+// POINT [SG]フェッチしたデータで静的なページを作成
 import Link from "next/link";
 
 export default function ArticleList({ list }) {

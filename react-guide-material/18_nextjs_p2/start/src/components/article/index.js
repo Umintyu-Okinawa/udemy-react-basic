@@ -1,3 +1,4 @@
+// POINT [SG]フェッチしたデータで動的なパスに応じてページを作成
 export default function Article({ data }) {
   return (
     <div className="container">
