@@ -1,8 +1,8 @@
 // POINT 複数ページでの状態の共有（Context使用）
 import { useState } from "react";
-import Form from "../../components/form";
-import List from "../../components/list";
-import { useAppContext } from "../../context/AppContext";
+import Form from "../../../src/components/form";
+import List from "../../../src/components/list";
+import { useAppContext } from "../../../src/context/AppContext";
 import { useRouter } from "next/router";
 import Link from "next/link";
 

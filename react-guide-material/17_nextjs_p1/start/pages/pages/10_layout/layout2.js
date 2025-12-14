@@ -1,4 +1,4 @@
-import Layout2 from "../../components/layout/layout2"
+import Layout2 from "../../../src/components/layout/layout2"
 
 export default function Page() {
   return (

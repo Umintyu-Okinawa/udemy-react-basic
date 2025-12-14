@@ -1,5 +1,5 @@
-import List from "../../components/list";
-import { useAppContext } from "../../context/AppContext";
+import List from "../../../src/components/list";
+import { useAppContext } from "../../../src/context/AppContext";
 import { useRouter } from "next/router";
 export default function PageList() {
   const [list] = useAppContext();
